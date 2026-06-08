@@ -1,0 +1,5 @@
+com\adopet\adopetbackend\service\CandidaturaVoluntariadoServiceTest.class
+com\adopet\adopetbackend\controller\AnimalControllerTest.class
+com\adopet\adopetbackend\service\SolicitacaoAdocaoServiceTest.class
+com\adopet\adopetbackend\service\AnimalServiceTest.class
+com\adopet\adopetbackend\AdopetBackendApplicationTests.class
